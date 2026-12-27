@@ -1,0 +1,14 @@
+format=1
+kind=channel
+release=2026122701
+version=0.9.0-beta1
+channel=stable
+date=2026-12-27
+expires=2027-03-27
+min_nrx=0.1.0
+package_file=neorixium-2026122701.neo.upg
+package_sha256=16e61e20205ac800f27015a1671259b6524b5c7e4f7397fb9877d4c666bab977
+package_size=16515
+package_url=https://github.com/NeoRixium/NeoRixium/releases/download/r2026122701/neorixium-2026122701.neo.upg
+changelog_path=releases/2026122701/CHANGELOG.md
+changelog_sha256=532eaabd9574880dbf76b9b8cc00832c20a6ec113d682299550d7a6e0f345e25
